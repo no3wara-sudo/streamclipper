@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamClipper</title>
+<meta name="description" content="StreamClipper turns livestream recordings into vertical short clips and posts them to TikTok, YouTube Shorts and Instagram Reels.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./"><i></i>StreamClipper</a>
+  <nav><a href="#how">How it works</a><a href="#tiktok">TikTok</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Short clips from your streams — automatically</h1>
+  <p class="lead">StreamClipper is a self-hosted tool for streamers and clip editors. It finds the best moments in a
+    livestream recording, edits them into vertical 9:16 clips and publishes them to TikTok, YouTube Shorts and
+    Instagram Reels.</p>
+
+  <div class="grid">
+    <div class="card"><h3>Finds the moments</h3><p>Audio peaks, chat activity and a speech transcript point to the
+      funny, emotional and epic parts of a stream.</p></div>
+    <div class="card"><h3>Edits the clip</h3><p>Webcam on top and gameplay below, a short headline, optional
+      subtitles, background music and banners.</p></div>
+    <div class="card"><h3>Publishes on schedule</h3><p>The user reviews every clip and chooses where and when it is
+      posted. Nothing is posted to an account the user has not connected.</p></div>
+  </div>
+
+  <h2 id="how">How it works</h2>
+  <ol class="steps">
+    <li><strong>Add a channel</strong> — the user adds a Twitch, YouTube or Kick channel that they own or have the
+      streamer's permission to clip.</li>
+    <li><strong>Clips are made</strong> — after a stream ends, StreamClipper downloads the recording, selects the best
+      moments and renders vertical clips.</li>
+    <li><strong>Review and edit</strong> — the user watches each clip in the editor and can change the cut, the layout,
+      the headline, the caption and the hashtags.</li>
+    <li><strong>Publish</strong> — the user picks the TikTok account, the privacy level and the interaction settings,
+      confirms, and the clip is posted (or scheduled).</li>
+  </ol>
+
+  <h2 id="tiktok">TikTok integration</h2>
+  <p>StreamClipper uses the official <strong>TikTok Login Kit</strong> and <strong>Content Posting API</strong>:</p>
+  <ul>
+    <li><strong>user.info.basic</strong> — to show which TikTok account is connected (display name and avatar).</li>
+    <li><strong>video.upload</strong> — to send a clip to the creator's TikTok inbox as a draft, so they can finish
+      editing in the TikTok app.</li>
+    <li><strong>video.publish</strong> — to post a clip directly to the creator's profile after they choose the privacy
+      level and confirm the post in StreamClipper.</li>
+  </ul>
+  <p>Before every direct post the user sees the connected account, a preview of the clip and its caption, chooses who
+    can view the video (no default is preselected), chooses whether comments, Duet and Stitch are allowed, and agrees
+    to TikTok's Music Usage Confirmation. Access can be revoked at any time in StreamClipper settings or in TikTok
+    (Settings → Security → Apps and services).</p>
+
+  <h2>Who runs it</h2>
+  <p>StreamClipper runs on the user's own computer or server. Recordings, clips and access tokens are stored there and
+    are not sent to third parties except the platforms the user publishes to. See the
+    <a href="privacy.html">Privacy Policy</a>.</p>
+</main>
+
+<footer><div class="wrap">
+  © 2026 StreamClipper · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> ·
+  <a href="https://github.com/no3wara-sudo/streamclipper/issues">Contact</a>
+</div></footer>
+</body>
+</html>
